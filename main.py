@@ -1,6 +1,9 @@
 import os
 from math import gcd, isqrt
 
+# Sigma(n) for up to 128 inputs below 2^62: factor each n (trial division,
+# deterministic Miller-Rabin, Pollard rho), then multiply prime-power sums.
+
 # Primes below 1000 for trial division.
 _sieve = bytearray(b"\x01") * 1000
 SMALL = []
