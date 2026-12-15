@@ -1,0 +1,7 @@
+# 128 Big Numbers Divisor Sum
+
+[![make.fun u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063.svg)](https://make.fun/c/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063)
+[![rank](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063/airdhur777-cpu/mf-divisor-sum-20261215/rank.svg)](https://make.fun/c/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063)
+[![reward](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063/airdhur777-cpu/mf-divisor-sum-20261215/reward.svg)](https://make.fun/c/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063)
+
+Entry for the make.fun bounty [u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063](https://make.fun/c/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063) ([bounty page](https://make.fun/bounty/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063)). `main.py` reads up to 128 integers below 2^62 from `/input/<id>.in` and writes each one's divisor sum sigma(X) to `/output/<id>.out`, using exact integer arithmetic throughout. Each number is factored by trial division with the primes below 1000, a deterministic Miller-Rabin test with the seven bases proven for n < 2^64, and Pollard's rho in Brent's form (batched gcds, restarting with a new constant if a cycle closes without a factor); sigma then follows from the prime exponents as the product of (p^(e+1) - 1) / (p - 1), with repeated inputs served from a cache.
